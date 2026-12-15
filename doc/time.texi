@@ -248,6 +248,10 @@ times divied by the total running time.
 Maximum resident set size of the process during its lifetime, in
 Kilobytes.
 
+Note: On FreeBSD, the reported value may be smaller than it ought to be,
+because FreeBSD updates the value only at timer ticks at which the process
+is running, not waiting.
+
 @item t
 Average resident set size of the process, in Kilobytes.
 
